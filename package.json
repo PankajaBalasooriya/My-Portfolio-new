@@ -15,7 +15,8 @@
     "sync": "astro sync",
     "icons": "node scripts/build-icons.mjs",
     "lighthouse": "node scripts/lighthouse.mjs",
-    "contrast": "node scripts/contrast.mjs"
+    "contrast": "node scripts/contrast.mjs",
+    "cv": "make -C cv"
   },
   "dependencies": {
     "@astrojs/mdx": "^4.3.14",

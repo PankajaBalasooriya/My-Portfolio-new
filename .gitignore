@@ -5,3 +5,15 @@ dist/
 *.log
 .env
 .env.production
+
+# LaTeX build artifacts (cv/)
+cv/*.aux
+cv/*.bbl
+cv/*.blg
+cv/*.fdb_latexmk
+cv/*.fls
+cv/*.log
+cv/*.out
+cv/*.run.xml
+cv/*.synctex.gz
+cv/*.toc
