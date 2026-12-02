@@ -16,6 +16,7 @@
 \usepackage{tabularx}
 \usepackage{graphicx}
 \RequirePackage{fontawesome}
+\usepackage{academicons}
 
 \pagestyle{fancy}
 \fancyhf{} % clear all header and footer fields
@@ -72,6 +73,18 @@
 }
 
 
+% Publication entry.
+% #1 title, #2 venue (carries the DOI link), #3 right-hand note (status or
+% distinction, may be empty), #4 authors with the owner underlined.
+\newcommand{\resumePublication}[4]{
+  \item[]
+    {\setlength{\parskip}{0pt}\setlength{\parindent}{0pt}
+     \textbf{#1}\par
+     \textit{#2}\hfill #3\par
+     #4\par}
+  \vspace{4pt}
+}
+
 \newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-3pt}}
 
 % \renewcommand{\labelitemi}{\textbullet}
@@ -104,8 +117,7 @@
 \href{https://www.pankajabalasooriya.me/}{\raisebox{-0.05\height}{\color{blue}\faGlobe} \ www.pankajabalasooriya.me} \ 
 
 \href{mailto:pankajabalasooriya@gmail.com}{\raisebox{-0.05\height}{\color{blue}\faEnvelope} \ pankajabalasooriya@gmail.com} \ $|$ \ 
-\href{https://wa.me/94701380990}{\raisebox{-0.05\height}{\color{green}\faWhatsapp} \ +94.70.138.0990}\
-\href{tel:+61433860990}{\raisebox{-0.05\height}{\color{blue}\faMobile} \ +61.433.86.0990} \\
+\href{https://wa.me/94701380990}{\raisebox{-0.05\height}{\color{green}\faWhatsapp} \ +94.70.138.0990} \\
 
 \end{center}
 % \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
@@ -127,7 +139,7 @@ Engineering undergraduate with hands-on experience in embedded systems design, r
       {Human Computer Interaction Research Internship at \href{https://exertiongameslab.org/people}{\textbf{Exertion Games Lab}}}{Dec 2025 - Jun 2026}
       \vspace{-3pt}
       {\scriptsize \textit{ \footnotesize{\newline{}$\bullet$ Designed embedded systems (STM32, custom PCBs), developed firmware and full-stack software, conducted user studies, 
-and co-authored papers for ACM UIST and ACM DIS 2026.}}}
+and co-authored papers for ACM DIS 2026 and ACM SportsHCI 2026.}}}
       
     \resumeSubheading
       {University of Moratuwa}{Moratuwa, Sri Lanka}
@@ -155,7 +167,7 @@ and co-authored papers for ACM UIST and ACM DIS 2026.}}}
       \vspace{3pt}
     \resumeSubheading
       {University of Moratuwa}{Moratuwa, Sri Lanka}
-      {B.Sc. Eng (Hons) in Electronic \& Telecommunication Engineering; CGPA: 3.73/4.00}{Feb 2023 - Present}
+      {B.Sc. Eng (Hons) in Electronic \& Telecommunication Engineering; CGPA: 3.71/4.00}{Feb 2023 - Present}
       \vspace{-3pt}
       {\scriptsize \textit{ \footnotesize{\newline{}$\bullet$ Robotics, Computer Vision, Electronic Control Systems Design, Circuits and Systems Design, Linear Algebra,
  Signals and Systems}}}
@@ -193,101 +205,71 @@ and co-authored papers for ACM UIST and ACM DIS 2026.}}}
 
   
 
-% % %-----------Publications-----------------
-% \section{Publications}
-%       \vspace{3pt}
-% \begin{itemize}[leftmargin=*]
-
-% \item[] Das, S., Saxena, K., Tinguely, J.C., Pal, A., \textbf{Wickramasinghe, N.L}., Khezri, A., Dubey, V. et al., (2023). SERS Nanowire Chip and Machine Learning-Enabled Classification of Wild-Type and Antibiotic-Resistant Bacteria at Species and Strain Levels. \textit{ACS Applied Materials \& Interfaces,} 15(20), 24047–24058. {\href{https://pubs.acs.org/doi/full/10.1021/acsami.3c00612}{ \color{blue}\faExternalLink}}
-
-% \item[] \textbf{Wickramasinghe, N. L}., \& Athif, M. (2022). Multi-label classification of reduced-lead ECGs using an interpretable deep convolutional neural network. \textit{Physiological Measurement,} 43(6), 064002{\href{https://drive.google.com/file/d/1JBhArThvAs-Rw0GP4Lmmksa_k947B6VB/view?usp=sharing}{ \color{blue}\faExternalLink}}
-
-% \item[] \textbf{Wickramasinghe, N. L}., \& Athif, M. (2021). Multi-label cardiac abnormality classification from electrocardiogram using deep convolutional neural networks. \textit{2021 Computing in Cardiology (CinC),} 48, 1-4.\href{https://www.cinc.org/archives/2021/pdf/CinC2021-352.pdf}{ \color{blue}\faExternalLink}
-
-% \end{itemize}
 
 \section{Publications}
 \vspace{3pt}
 \begin{itemize}[leftmargin=*]
 
-\item[] \textbf{Balasooriya, P.}, Pathirana, R.O., Warushavithana, N.D., Ravishan, N., Sabnis, N., \& Elvitigala, D.S. (2026). VibeCoP: Enhancing the Proprioception of Center of Pressure using Vibrotactile Feedback. \textit{Under review at ACM UIST 2026.}
+\resumePublication
+  {Demonstrating VibeCoP: Guiding Balance Exercises through a Center of Pressure encoded Vibrotactile Waistband}
+  {ACM SportsHCI Companion 2026 $\cdot$ pp. 1--5 \href{https://doi.org/10.1145/3801727.3844936}{\color{blue}\aiDoi}}
+  {}
+  {Pathirana, R.O., \underline{Balasooriya, P.}, Warushavithana, N.D., Ravishan, N., Sabnis, N., Mueller, F., \& Elvitigala, D.S.}
 
-\item[] Luo, H., \textbf{Balasooriya, P.}, Pathirana, R.O., Wang, H., Elvitigala, D.S., \& Mueller, F. (2026). Listen to the Plant: Exploring the Design of Plant Care as an Auditory Interface to Promote Caregiving Behavior. \textit{Companion Publication of ACM DIS 2026 (Provocation / Work-in-Progress),} 315--319. \href{https://doi.org/10.1145/3802974.3809437}{\color{blue}\faExternalLink}
+\resumePublication
+  {SymbioSip: Human-Plant Symbiosis through a Bidirectional Hydration System}
+  {ACM DIS Companion 2026 (Interactivity) $\cdot$ pp. 566--570 \href{https://doi.org/10.1145/3802974.3808024}{\color{blue}\aiDoi}}
+  {\textbf{People's Choice $\cdot$ 1\textsuperscript{st} Runner Up}}
+  {Luo, H., Perera, K., Montoya, M.F., Pathirana, R.O., \underline{Balasooriya, P.}, Patibanda, R., Elvitigala, D.S., Toups Dugas, P.O., \& Mueller, F.}
 
-\item[] Luo, H., Perera, K., Montoya, M.F., Pathirana, R.O., \textbf{Balasooriya, P.}, Patibanda, R., Elvitigala, D.S., Toups Dugas, P.O., \& Mueller, F. (2026). SymbioSip: Human-Plant Symbiosis through a Bidirectional Hydration System. \textit{Companion Publication of ACM DIS 2026 (Interactivity),} 566--570. \textbf{People's Choice Interactivity, 1\textsuperscript{st} Runner Up.} \href{https://doi.org/10.1145/3802974.3808024}{\color{blue}\faExternalLink}
+\resumePublication
+  {Listen to the Plant: Exploring the Design of Plant Care as an Auditory Interface to Promote Caregiving Behavior}
+  {ACM DIS Companion 2026 (Provocation / Work-in-Progress) $\cdot$ pp. 315--319 \href{https://doi.org/10.1145/3802974.3809437}{\color{blue}\aiDoi}}
+  {}
+  {Luo, H., \underline{Balasooriya, P.}, Pathirana, R.O., Wang, H., Elvitigala, D.S., \& Mueller, F.}
 
-\item[] Pathirana, R.O., \textbf{Balasooriya, P.}, Warushavithana, N.D., Ravishan, N., Sabnis, N., Mueller, F., \& Elvitigala, D.S. (2026). Demonstrating VibeCoP: Guiding Balance Exercises through a Center of Pressure encoded Vibrotactile Waistband. \textit{Companion Proceedings of ACM SportsHCI 2026,} 1--5. \href{https://doi.org/10.1145/3801727.3844936}{\color{blue}\faExternalLink}
+\resumePublication
+  {CoPSense: Improving Control over User's Center of Pressure using Passive Vibrotactile Feedback}
+  {ACM IMWUT}
+  {\textit{Under review}}
+  {Pathirana, R.O., \underline{Balasooriya, P.}, Ravishan, N., Warushavithana, N.D., Mueller, F., Sabnis, N., \& Elvitigala, D.S.}
 
 \end{itemize}
 
-% %-----------Skills-----------------    
-% \vspace{-5pt}
-% \section{Skills Summary}
-% 	\resumeSubHeadingListStart
-% 	\resumeSubItem{Programming Languages}{C, C++, Python, Matlab}
-%   \resumeSubItem{Tools}{
-%     \vspace{-9pt}
-%     \begin{itemize}
-%       \setlength\itemsep{-0.2em}
-%       \item \textbf{PCB Designing:} Altium Designer
-%       \item \textbf{CAD: } SolidWorks
-%       \item \textbf{Embedded Development:} STM32Cube, PlatformIO, FreeRTOS
-%       \item \textbf{Robotics:} ROS2 Humble, Webots, Gazebo
-%       \item \textbf{Operating Systems \& Shells:} Linux (Ubuntu), WSL, Bash
-%       \item \textbf{Design and Simulation:} LTSpice, Proteus, Simulink
-%     \end{itemize}
-%   }
-% 	\resumeSubItem{Frameworks}{Tensorflow, PyTorch, Open CV, Sci-Kit Learn, NodeRED, Edge Impulse}
-%   \resumeSubItem{Languages}{English (professional proficiency), Sinhala (native proficiency)}
-%   \
-% % 	\resumeSubItem{Soft Skills}{Leadership, Project Management, Writing, Public Speaking, Time Management}
-
-% \resumeSubHeadingListEnd
-% \textbf{Areas of Interest: }Robotics and Automation, Robotics Perception, Reinforcement Learning, Embedded Systems, Human-Computer Interaction, Edge AI.
-
-% %\textbf{Areas of Interest: }Robotics and Automation, Embedded Systems, Embedded, Edge AI.
-
-% \vspace{1pt}
 
 %-----------Skills-----------------    
 \vspace{-5pt}
 \section{Skills Summary}
-	\resumeSubHeadingListStart
-	\resumeSubItem{Programming Languages}{Python, C++, C, Matlab}
-  \resumeSubItem{Tools}{
-    \vspace{-9pt}
-    \begin{itemize}
-      \setlength\itemsep{-0.2em}
-      \item \textbf{Embedded Development:} STM32Cube, PlatformIO, FreeRTOS, ESP-IDF
-      \item \textbf{PCB Design:} Altium Designer
-      \item \textbf{CAD:} SolidWorks
-      \item \textbf{Robotics \& Simulation:} ROS2 Humble, Gazebo, Webots, RViz, ArduPilot          
-      \item \textbf{Operating Systems \& Shells:} Linux (Ubuntu), WSL, Bash
-      \item \textbf{Design and Simulation:} LTSpice, Proteus, Simulink
-    \end{itemize}
-  }
-	\resumeSubItem{AI \& ML Frameworks}{TensorFlow, PyTorch, OpenCV, YOLO, Scikit-Learn, Edge Impulse}
-  \resumeSubItem{Web \& App Dev}{React, Flask, Node-RED, REST APIs, MQTT, WebSockets}
-  \resumeSubItem{Languages}{English (professional proficiency), Sinhala (native proficiency)}
-\resumeSubHeadingListEnd
-\textbf{Areas of Interest: }Embedded Systems, Industrial Automation, IoT Systems, Power Electronics, Robotics, Edge AI, Human-Computer Interaction.
+\vspace{3pt}
+{\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{0.97\textwidth}{@{}>{\bfseries\raggedright\arraybackslash}p{0.27\textwidth}X@{}}
+Programming: & C, C++, Python, MATLAB \\
+Microcontrollers \& SBCs: & STM32, ESP32, ATmega, Raspberry Pi \\
+Embedded \& RTOS: & STM32CubeIDE, PlatformIO, ESP-IDF, Arduino, FreeRTOS, low-power design \\
+Interfaces \& Protocols: & UART, SPI, I2C, DMA, RS485, BLE, ESP-NOW, LoRa, MQTT, WebSockets \\
+Hardware Design: & Altium Designer, SolidWorks, LTSpice, Proteus, multi-layer PCB design \\
+Robotics \& Simulation: & ROS 2 Humble, Isaac Sim, Gazebo, Webots, RViz, ArduPilot / Pixhawk, Simulink \\
+AI \& ML: & Multi-agent reinforcement learning, PyTorch, OpenCV, Edge Impulse \\
+Software \& Web: & FastAPI, Next.js, React, Node-RED, SQLite, REST APIs, Git \\
+Languages: & English (professional proficiency), Sinhala (native proficiency) \\
+\end{tabularx}}
+\vspace{4pt}
+
+\textbf{Areas of Interest: }Embedded Systems, Robotics and Perception, Low-Power and Edge AI, Industrial Automation, Wearable Computing, Human-Computer Interaction.
 \vspace{1pt}
 
 \section{Final Year Project}
 \vspace{3pt}
 \resumeSubHeadingListStart
 
-\resumeSubheadingN{Cooperative Multi-Drone Payload Transport}{\textit{2026 – Present}}
+\resumeSubheadingN{Multi-Drone Reinforcement Learning for Collaborative Payload Transport}{\textit{Jun 2026 – Present}}
 \begin{itemize}
 \itemsep0em
-\item Decentralised control of the full 6-DoF pose of a payload carried by three cooperating quadcopters, with no central controller and no drone-to-drone communication — each drone reacts only to the payload's broadcast state.
-\item Policies trained cooperatively with multi-agent reinforcement learning in simulation and transferred to hardware; validated on real outdoor figure-eight trajectory tracking.
-\item Presented at the research showcase for the National University of Singapore academic visit to Moratuwa (Oct 2026).
+\item Decentralised control of the full 6-DoF pose of a payload carried by three cooperating quadcopters, with no central controller and no drone-to-drone communication. Each drone reacts only to the payload's broadcast state.
+\item Policies trained in simulation and deployed on real hardware.
 \end{itemize}
 
-Tools \& technologies: Multi-Agent Reinforcement Learning, Python, ROS 2, Gazebo, ArduPilot.
-\vspace{2pt}
-\newline{}\textit{\footnotesize Supervised by Dr. Peshala Jayasekara (University of Moratuwa); co-supervised by Deepana Ishtaweera (Robotic Systems Lab, ETH Z\"urich).}
+Tools \& technologies: Multi-Agent Reinforcement Learning, Python, Isaac Sim, ROS 2, Gazebo, ArduPilot.
 
 \vspace{3pt}
 \resumeSubHeadingListEnd
@@ -296,10 +278,10 @@ Tools \& technologies: Multi-Agent Reinforcement Learning, Python, ROS 2, Gazebo
 \vspace{3pt}
 \resumeSubHeadingListStart
 
-\resumeSubheadingN{FootSense – Diabetic Foot Health Monitoring Platform}{\textit{Dec 2025 – Present}}
+\resumeSubheadingN{FootSense – Diabetic Foot Health Monitoring Platform}{\textit{Dec 2025 – Jun 2026}}
 \begin{itemize}
 \itemsep0em
-\item Led full hardware R\&D including electronic design, sensor integration, and PCB development for a home-based diabetic foot ulcer early detection system.
+\item Designed the hardware for the MVP of a home-based diabetic foot ulcer early detection system, covering electronic design, sensor selection and integration, and multi-layer PCB development.
 \item Developed STM32 firmware for sensor data acquisition, a mobile companion app, cloud backend, and a clinician-facing web dashboard with thermal heatmap visualization.
 %\item Designed accessible HCI interfaces for elderly diabetic patients and remote clinician monitoring.
 \end{itemize}
@@ -309,7 +291,7 @@ Tools \& technologies: Multi-Agent Reinforcement Learning, Python, ROS 2, Gazebo
 \itemsep0em
 % \item Developed a wearable system measuring real-time CoP from FSR insoles and delivering directional vibrotactile feedback via a six-motor belt.
 \item Designed ESP32-S3 dual-core FreeRTOS firmware, ESP-NOW communication, and real-time motor control.
-\item Co-authored research paper submitted to \textit{ACM UIST 2026} (currently under review).
+\item Co-authored research paper submitted to \textit{ACM IMWUT} (currently under review).
 \end{itemize}
 % Tools \& technologies: ESP32-S3, FreeRTOS, PlatformIO, ESP-NOW, DRV2605, Altium Designer, WebSockets
 
@@ -329,25 +311,6 @@ Tools \& technologies: Multi-Agent Reinforcement Learning, Python, ROS 2, Gazebo
 \vspace{3pt}
 \resumeSubHeadingListStart
 
-\resumeSubheadingN{Industrial Omnidirectional Robot Platform \href{https://www.pankajabalasooriya.me/projects/omni-directional-robot}{\color{blue}\faExternalLink}}{\textit{March 2025 - July 2025}}
-\begin{itemize}
-\itemsep0em
-\item Designed a closed-loop DC motor controller with velocity control using STM32F446RE Microcontroller.
-\item A custom PCB in Altium Designer and an enclosure in SolidWorks for the motor controller.
-\item A FreeRTOS-based firmware for real-time control, sensor data handling and communication.
-\end{itemize}
-
-Tools \& technologies: STM32Cube, Embedded C, Altium Designer, SolidWorks, FreeRTOS, RS485
-
-\resumeSubheadingN{Smart Medibox \href{https://github.com/PankajaBalasooriya/EN2853-MediBox-220054N}{\color{blue}\faGithub}}{\textit{Apr 2025 – Jun 2025}}
-\begin{itemize}
-\itemsep0em
-\item An IoT-based automation device with time-based alarms, environmental monitoring, and remote dashboard.
-\item Implemented an ESP32-based system with NTP time sync, MQTT communication, OLED display UI, and Node-RED web dashboard.
-\end{itemize}
-
-Tools \& technologies: ESP32, C++, MQTT, Node-RED, DHT11, NTP.
-
 \resumeSubheadingN{Autonomous Driving System – Formula Student (Falcon-E UOM)} {\textit{Jan 2026 – Present}}
 \begin{itemize}
 \itemsep0em 
@@ -359,23 +322,31 @@ Tools \& technologies: ESP32, C++, MQTT, Node-RED, DHT11, NTP.
 
 Tools \& technologies: ROS 2 Humble, Gazebo, C++, Python, Ackermann Steering, RViz
 
-% \resumeSubheadingN{YASKAWA GP7 Robot Arm Simulation
-% \href{https://github.com/PankajaBalasooriya/gp7_ws}{\color{blue}\faGithub}}{\textit{Oct 2025 – Nov 2025}}
-% \begin{itemize}
-% \itemsep0em
-% \item Modeled a 6 DoF serial manipulator with D-H parameterization, forward and inverse kinematics.
-% \item Implemented trajectory planning with trapezoidal velocity profiling to execute orientation-preserving pick-and-place in Rviz.
-% \item Developed ROS 2 based joint control for real-time motion execution and gripper actuation in simulation.
-% \end{itemize}
+\resumeSubheadingN{Industrial Omnidirectional Robot Platform \href{https://www.pankajabalasooriya.me/projects/omni-directional-robot}{\color{blue}\faExternalLink}}{\textit{March 2025 - July 2025}}
+\begin{itemize}
+\itemsep0em
+\item Designed a closed-loop DC motor controller with velocity control using STM32F446RE Microcontroller.
+\item A custom PCB in Altium Designer and an enclosure in SolidWorks for the motor controller.
+\item A FreeRTOS-based firmware for real-time control, sensor data handling and communication.
+\end{itemize}
 
-% Tools \& technologies: ROS 2, Rviz, Python, SolidWorks, Inverse Kinematics, Trajectory Planning
+Tools \& technologies: STM32Cube, Embedded C, Altium Designer, SolidWorks, FreeRTOS, RS485
+
+\resumeSubheadingN{LoRa-Based Event Access Control Unit (EN4440)}{\textit{Sep 2026 – Dec 2026}}
+\begin{itemize}
+\itemsep0em
+\item A battery-powered RFID access node on a custom STM32F446RE PCB: PN532 reader over UART with DMA, SX1278 LoRa at 433 MHz, and a Raspberry Pi 4 gateway deciding each verdict.
+\item Power-efficient FreeRTOS firmware using tickless Stop mode.
+\end{itemize}
+
+Tools \& technologies: STM32F446RE (C, STM32CubeIDE), FreeRTOS, Altium Designer, AES-128, LoRa (SX1278), Raspberry Pi, FastAPI, Next.js.
 
 \resumeSubheadingN{Autonomous Drone System\href{https://github.com/PankajaBalasooriya/RoboFestDrone-Pulztrones}{\color{blue}\faExternalLink}}{\textit{Sep 2025 – Nov 2025}}
 \begin{itemize}
 \itemsep0em
 \item Developed a fully onboard autonomous drone capable of completing multi-stop precision landings on alphabetically marked pads under real outdoor conditions.
 \item Implemented a custom-trained YOLO-based vision system for real-time letter detection using Raspberry Pi.
-\item Designed autonomy logic for takeoff, waypoint flight, pad detection, touch-and-go landings, and final precision landing—without GPS.
+\item Designed autonomy logic for takeoff, waypoint flight, pad detection, touch-and-go landings, and final precision landing without GPS.
 \end{itemize}
 
 Tools \& technologies: YOLO (Custom Training), Raspberry Pi (Python, OpenCV), ArduPilot, Pixhawk.
@@ -434,6 +405,26 @@ Tools \& technologies: Webots, OpenCV, Python, Raspberry Pi, Ubuntu
 
 Tools \& Technologies: PlatformIO, ATmega2560, Arduino, SolidWorks, VL53L0X, TCS3200.
 
+\resumeSubheadingN{Smart Medibox \href{https://github.com/PankajaBalasooriya/EN2853-MediBox-220054N}{\color{blue}\faGithub}}{\textit{Apr 2025 – Jun 2025}}
+\begin{itemize}
+\itemsep0em
+\item An IoT-based automation device with time-based alarms, environmental monitoring, and remote dashboard.
+\item Implemented an ESP32-based system with NTP time sync, MQTT communication, OLED display UI, and Node-RED web dashboard.
+\end{itemize}
+
+Tools \& technologies: ESP32, C++, MQTT, Node-RED, DHT11, NTP.
+
+% \resumeSubheadingN{YASKAWA GP7 Robot Arm Simulation
+% \href{https://github.com/PankajaBalasooriya/gp7_ws}{\color{blue}\faGithub}}{\textit{Oct 2025 – Nov 2025}}
+% \begin{itemize}
+% \itemsep0em
+% \item Modeled a 6 DoF serial manipulator with D-H parameterization, forward and inverse kinematics.
+% \item Implemented trajectory planning with trapezoidal velocity profiling to execute orientation-preserving pick-and-place in Rviz.
+% \item Developed ROS 2 based joint control for real-time motion execution and gripper actuation in simulation.
+% \end{itemize}
+
+% Tools \& technologies: ROS 2, Rviz, Python, SolidWorks, Inverse Kinematics, Trajectory Planning
+
 % \resumeSubheadingN{TrailGuard - Portable Environmental Monitoring Device \href{https://github.com/PankajaBalasooriya/TrailGuard}{\color{blue}\faGithub}}{\textit{Feb 2024 - July 2024}}
 % \begin{itemize}
 % \itemsep0em 
@@ -476,7 +467,7 @@ Tools \& Technologies: PlatformIO, ATmega2560, Arduino, SolidWorks, VL53L0X, TCS
 
 \resumeSubheading{1\textsuperscript{st} Runner Up $|$ People's Choice Interactivity $|$ ACM DIS 2026, NUS Singapore \href{https://www.pankajabalasooriya.me/blog/acm-dis-2026-singapore/}{\color{blue}\faExternalLink}}{\textit{June 2026}}{For the \textit{SymbioSip} interactivity demo, voted by conference attendees}{}
 \resumeSubheading{1\textsuperscript{st} Runner Up $|$ Sri Lanka Robotics Challenge \href{https://www.pankajabalasooriya.me/projects/slrc-2025}{\color{blue}\faExternalLink}}{\textit{April 2025}}{A STM32/Vision Based autonomous robot to complete the given task}{}
-\resumeSubheading{1\textsuperscript{st} Runner Up $|$ Robofest 2025 | Open Category \href{https://www.pankajabalasooriya.me/projects/slrc-2025}{\color{blue}\faExternalLink}}{\textit{Oct 2025}}{Vision based Autonomous Drone Navigation}{}
+\resumeSubheading{1\textsuperscript{st} Runner Up $|$ Robofest 2025 $|$ Open Category \href{https://www.pankajabalasooriya.me/projects/slrc-2025}{\color{blue}\faExternalLink}}{\textit{Oct 2025}}{Vision based Autonomous Drone Navigation}{}
 \resumeSubheading{2\textsuperscript{nd} Runner Up $|$ IESL Robogames 2024 \href{https://www.pankajabalasooriya.me/projects/iesl-robogames-2024}{\color{blue}\faExternalLink}}{\textit{April 2025}}{Autonomous navigation for Kobuki robots using OpenCV, Webots Simulation, and Raspberry Pi}{}
 \resumeSubheading{2\textsuperscript{nd} Runner Up $|$ GENESIZ'25 $|$ KDU, Sri Lanka\href{https://drive.google.com/file/d/1QnFtClTv_gvn57w7vES8Rm9sPEy5ILXj/view?usp=sharing}{\color{blue}\faTrophy}}{\textit{Aug 2025}}{Open theme idea pitching Challenge: \textit{“Omnidirectional Robots For industries”}}{}
 \resumeSubheading{1\textsuperscript{st} Place $|$ EN2533: Robot Design and Competition \href{https://www.pankajabalasooriya.me/projects/en2533-robot}{\color{blue}\faExternalLink}}{\textit{Dec 2024}}{A Robot with autonomous navigation to complete the given task}{}
@@ -647,14 +638,12 @@ Tools \& Technologies: PlatformIO, ATmega2560, Arduino, SolidWorks, VL53L0X, TCS
     % Department of Electronic \& Telecom. Engineering \\
     % University of Moratuwa, Sri Lanka \\
     % \href{mailto:rohan@uom.lk}{\color{blue}\faEnvelope\ \texttt{rohan@uom.lk}} \\
-    \textbf{Dr. Don Samitha Elvitigala} \\
-    \textit{Senior Lecturer / Assistant Professor, FIT} \\
-    \textit{Deputy Course Director, Monash Online (MCS)} \\
-    Department of Human Centred Computing \\
-    Faculty of Information Technology \\
-    Monash University, Australia \\
-    \href{mailto:don.elvitigala@monash.edu}{\color{blue}\faEnvelope\ \texttt{don.elvitigala@monash.edu}} \\
-    \href{tel:+61490830383}{\color{blue}\faMobile\ +61-490-830 383} \\
+    \textbf{Dr. Peshala Jayasekara} \\
+    %\textit{B.Sc.Eng.Hons(Moratuwa), M.Eng(UTokyo), Ph.D(UTokyo), MIEEE} \\
+    \textit{Senior Lecturer} \\
+    Department of Electronic \& Telecom. Engineering \\
+    University of Moratuwa, Sri Lanka \\
+    \href{mailto:peshala@uom.lk}{\color{blue}\faEnvelope\ \texttt{peshala@uom.lk}} \\
     %\href{tel:+94717439389}{\faPhone\ +94 71 743 9389} \\
     %\href{https://rohan.staff.uom.lk}{\faGlobe\ rohan.staff.uom.lk} \\
     \vspace{0.1em}
@@ -679,12 +668,13 @@ Tools \& Technologies: PlatformIO, ATmega2560, Arduino, SolidWorks, VL53L0X, TCS
     % Vertical space between references
 
     %--- Reference 2 ---
-    \textbf{Dr. Peshala Jayasekara} \\
-    %\textit{B.Sc.Eng.Hons(Moratuwa), M.Eng(UTokyo), Ph.D(UTokyo), MIEEE} \\
-    \textit{Senior Lecturer} \\
-    Department of Electronic \& Telecom. Engineering \\
-    University of Moratuwa, Sri Lanka \\
-    \href{mailto:peshala@uom.lk}{\color{blue}\faEnvelope\ \texttt{peshala@uom.lk}} \\
+    \textbf{Dr. Don Samitha Elvitigala} \\
+    \textit{Senior Lecturer / Assistant Professor, FIT} \\
+    Department of Human Centred Computing \\
+    Faculty of Information Technology \\
+    Monash University, Australia \\
+    \href{mailto:don.elvitigala@monash.edu}{\color{blue}\faEnvelope\ \texttt{don.elvitigala@monash.edu}} \\
+    \href{tel:+61490830383}{\color{blue}\faMobile\ +61-490-830 383} \\
     %\href{tel:+94 71 127 38 44}{\faPhone\ +94 71 127 38 44}
     % Phone number can be added here if available
 
